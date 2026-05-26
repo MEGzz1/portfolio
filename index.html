@@ -385,7 +385,29 @@ footer span{
   nav{padding:1rem 1.5rem;}
   .nav-links{display:none;}
   .hero{grid-template-columns:1fr;padding:5rem 1.5rem 2rem;text-align:center;}
-  .hero-visual{display:none;}
+  .hero-visual{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position:relative;
+    z-index:1;
+    margin-top:2rem;
+  }
+  .avatar-ring{
+    width:260px;
+    height:260px;
+  }
+  .float-card.tr{
+    right:-10px;
+    top:0px;
+  }
+  .float-card.bl{
+    left:-10px;
+    bottom:10px;
+  }
+  .hero-btns{
+    justify-content:center;
+  }
   section{padding:3.5rem 1.5rem;}
   .about-grid{grid-template-columns:1fr;}
 }
